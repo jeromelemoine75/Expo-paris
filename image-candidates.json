@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T08:45:30.183875+00:00",
+  "generated_at": "2026-11-30T08:57:22.303004+00:00",
   "notice": "Research candidates only. Rights and exact exhibition correspondence must be reviewed before publication.",
   "exhibitions": [
     {
@@ -95,7 +95,72 @@
       "id": 9,
       "title": "Andy Warhol : la ligne et l’image",
       "venue": "Musée du Luxembourg",
-      "candidates": []
+      "candidates": [
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/styles/w1920_extra_wide/public/2026-09/Affiche_expo_Warhol_2026.jpg?itok=d0EbwjG4",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "Affiche de l'exposition Andy Warhol. La ligne et l'image (fond rose avec autoportrait de l'artiste)",
+          "score": 16,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/styles/w1920_extra_wide/public/2026-06/Visuel_%C5%93uvre_AndyWarhol_Self-Portrait_1978_The_Andy_Warhol_Museum.jpg?itok=9RSgHZOU",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "Andy Warhol, Self-Portrait, 1978",
+          "score": 10,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/2026-06/Visuel_%C5%93uvre_AndyWarhol_Self-Portrait_1978_The_Andy_Warhol_Museum.jpg",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "",
+          "score": 9,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/mdl-logo.png",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "Accueil",
+          "score": 4,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/styles/thumbnail_w200/public/2026-07/Logo_CAPAROL.png?itok=tUBcF-u7",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "CAPAROL - The power of surface",
+          "score": 4,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/styles/thumbnail_w200/public/2024-10/France.tv_-_logo_2022.svg_.png?itok=MaxD5wuO",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "france.tv",
+          "score": 4,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/styles/thumbnail_w200/public/2026-02/LOGO_RADIO_NOVA%20%28Black%29.jpg?itok=MeeRHFLx",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "radio nova",
+          "score": 4,
+          "rights": "unverified",
+          "approved": false
+        },
+        {
+          "url": "https://museeduluxembourg.fr/sites/museeduluxembourg/files/styles/thumbnail_w200/public/2025-01/Logo_inrockuptibles_noir.jpg?itok=eMzyPa2u",
+          "source_page": "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+          "alt": "Les Inrockuptibles",
+          "score": 4,
+          "rights": "unverified",
+          "approved": false
+        }
+      ]
     },
     {
       "id": 11,
